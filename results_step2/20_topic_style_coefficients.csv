@@ -1,0 +1,13 @@
+﻿feature,coef,feature_type
+topic_0,-2.5151037536406413,topic
+topic_1,4.513108137434921,topic
+topic_2,-5.0501053738777735,topic
+topic_3,4.540394256257687,topic
+seg_chars,-0.04628705616495294,style
+seg_tokens,0.11703478905893078,style
+avg_sent_chars,-2.016378204470331,style
+max_sent_chars,0.0018922603561841544,style
+mean_sent_chars,2.0306561473046223,style
+comma_per_100,0.05119811770609069,style
+quotes_per_sent,-0.09430689934222898,style
+tokens_per_sent,-0.058508770048769844,style

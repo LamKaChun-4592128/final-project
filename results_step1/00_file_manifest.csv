@@ -1,0 +1,7 @@
+﻿author,title,url,raw_file,raw_chars,raw_paragraphs_after_split,kept_paragraphs,dropped_paragraphs,total_tokens,unique_tokens
+张爱玲,倾城之恋,https://raw.githubusercontent.com/mcjkurz/qhchina-data/refs/heads/main/corpora/authors/张爱玲/张爱玲_倾城之恋.txt,raw_texts/张爱玲_倾城之恋.txt,26380,96,89,7,8663,4104
+张爱玲,金锁记,https://raw.githubusercontent.com/mcjkurz/qhchina-data/refs/heads/main/corpora/authors/张爱玲/张爱玲_金锁记.txt,raw_texts/张爱玲_金锁记.txt,95832,1490,1004,486,26811,6716
+张爱玲,茉莉香片,https://raw.githubusercontent.com/mcjkurz/qhchina-data/refs/heads/main/corpora/authors/张爱玲/张爱玲_茉莉香片.txt,raw_texts/张爱玲_茉莉香片.txt,14946,96,90,6,4708,2464
+沈从文,边城,https://raw.githubusercontent.com/mcjkurz/qhchina-data/refs/heads/main/corpora/authors/沈从文/沈从文_边城.txt,raw_texts/沈从文_边城.txt,49337,644,316,328,15697,5393
+沈从文,八骏图,https://raw.githubusercontent.com/mcjkurz/qhchina-data/refs/heads/main/corpora/authors/沈从文/沈从文_八骏图.txt,raw_texts/沈从文_八骏图.txt,27595,333,201,132,9042,3822
+沈从文,长河,https://raw.githubusercontent.com/mcjkurz/qhchina-data/refs/heads/main/corpora/authors/沈从文/沈从文_长河.txt,raw_texts/沈从文_长河.txt,96568,1007,646,361,33096,10683
